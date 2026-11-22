@@ -1,0 +1,621 @@
+{
+ "version": 1,
+ "sounds": [
+  {
+   "id": "heavy_rain",
+   "file": "heavy-rain.ogg",
+   "category": "rain",
+   "bundled": true,
+   "volume": 0.7,
+   "license": "Owner",
+   "credit": "Provided by the SleepOpt developer",
+   "bytes": 428542,
+   "sha256": "661732b1a3185e897640e7eff614b1125a3b1cc791242ece6a14c02adf571e3f",
+   "name": {
+    "en": "Heavy Rain",
+    "tr": "Sağanak Yağmur"
+   },
+   "mood": {
+    "en": "Steady downpour",
+    "tr": "Durmayan sağanak"
+   }
+  },
+  {
+   "id": "long_rain",
+   "file": "long-rain.ogg",
+   "category": "rain",
+   "bundled": true,
+   "volume": 0.7,
+   "license": "Owner",
+   "credit": "Provided by the SleepOpt developer",
+   "bytes": 1095643,
+   "sha256": "543278fc53fd8c16bfc9b31e1180cb57072ecebb401b6feb93262921168b8477",
+   "name": {
+    "en": "Gentle Rain",
+    "tr": "Hafif Yağmur"
+   },
+   "mood": {
+    "en": "Soft & even",
+    "tr": "Yumuşak ve düzenli"
+   }
+  },
+  {
+   "id": "rain_jungle",
+   "file": "rain-jungle.ogg",
+   "category": "rain",
+   "bundled": true,
+   "volume": 0.65,
+   "license": "Owner",
+   "credit": "Provided by the SleepOpt developer",
+   "bytes": 603048,
+   "sha256": "b2d00c5a659f18a024eb53b2306127935028c47b594e0f5babe0db8eb58df4d6",
+   "name": {
+    "en": "Rain in the Jungle",
+    "tr": "Ormanda Yağmur"
+   },
+   "mood": {
+    "en": "Tropical shower",
+    "tr": "Tropik sağanak"
+   }
+  },
+  {
+   "id": "jungle_sound",
+   "file": "jungle-sound.ogg",
+   "category": "nature",
+   "bundled": true,
+   "volume": 0.65,
+   "license": "Owner",
+   "credit": "Provided by the SleepOpt developer",
+   "bytes": 285278,
+   "sha256": "86139cd9ac1510c5b3265e96d3113b628cde517257e2dbd9c5373f8224cc31ff",
+   "name": {
+    "en": "Jungle Night",
+    "tr": "Orman Gecesi"
+   },
+   "mood": {
+    "en": "Insects & leaves",
+    "tr": "Böcekler ve yapraklar"
+   }
+  },
+  {
+   "id": "harbour_nature",
+   "file": "harbour_nature.ogg",
+   "category": "water",
+   "bundled": false,
+   "volume": 0.65,
+   "license": "Owner",
+   "credit": "Provided by the SleepOpt developer",
+   "bytes": 4441097,
+   "sha256": "9190e55453c888585aee2783b59c840420bfa81b9d0c58c4ec8887fb9749016c",
+   "name": {
+    "en": "Harbour Evening",
+    "tr": "Liman Akşamı"
+   },
+   "mood": {
+    "en": "Water & birds",
+    "tr": "Su ve kuşlar"
+   },
+   "url": "https://etokoc.github.io/sleepopt-sounds/sounds/harbour_nature.ogg"
+  },
+  {
+   "id": "volcano_jungle",
+   "file": "volcano_jungle.ogg",
+   "category": "nature",
+   "bundled": false,
+   "volume": 0.55,
+   "license": "Owner",
+   "credit": "Provided by the SleepOpt developer",
+   "bytes": 889080,
+   "sha256": "bfe61ff76e339a8724cc6475e6fe06c8289082363e63fa086abbd173618bbf79",
+   "name": {
+    "en": "Volcanic Forest",
+    "tr": "Volkanik Orman"
+   },
+   "mood": {
+    "en": "Deep & earthy",
+    "tr": "Derin ve toprak"
+   },
+   "url": "https://etokoc.github.io/sleepopt-sounds/sounds/volcano_jungle.ogg"
+  },
+  {
+   "id": "cool_sound",
+   "file": "cool_sound.ogg",
+   "category": "ambient",
+   "bundled": false,
+   "volume": 0.6,
+   "license": "Owner",
+   "credit": "Provided by the SleepOpt developer",
+   "bytes": 367710,
+   "sha256": "7a9987ff2fa329ac0945a5b1f0fd596d8eaf035cb39ce4e72415a4d40ebf8c06",
+   "name": {
+    "en": "Cool Breeze",
+    "tr": "Serin Esinti"
+   },
+   "mood": {
+    "en": "Airy calm",
+    "tr": "Ferah sakinlik"
+   },
+   "url": "https://etokoc.github.io/sleepopt-sounds/sounds/cool_sound.ogg"
+  },
+  {
+   "id": "box_fan",
+   "file": "box_fan.ogg",
+   "category": "noise",
+   "bundled": false,
+   "volume": 0.5,
+   "license": "Synth",
+   "credit": "Generated for SleepOpt (ffmpeg synthesis)",
+   "bytes": 1540436,
+   "sha256": "24c4d0d6556f746d8e578025427b74c40b5d448bd2c408626c0875cb13949e91",
+   "name": {
+    "en": "Bedroom Fan",
+    "tr": "Yatak Odası Vantilatörü"
+   },
+   "mood": {
+    "en": "Steady airflow",
+    "tr": "Sabit hava akışı"
+   },
+   "url": "https://etokoc.github.io/sleepopt-sounds/sounds/box_fan.ogg"
+  },
+  {
+   "id": "brown_noise",
+   "file": "brown_noise.ogg",
+   "category": "noise",
+   "bundled": false,
+   "volume": 0.55,
+   "license": "Synth",
+   "credit": "Generated for SleepOpt (ffmpeg synthesis)",
+   "bytes": 1573580,
+   "sha256": "7b0627ac6e0b21f787c6dc34d549e1746a3729554f7626c039c5bdced47b309b",
+   "name": {
+    "en": "Brown Noise",
+    "tr": "Kahverengi Gürültü"
+   },
+   "mood": {
+    "en": "Deep, warm rumble",
+    "tr": "Derin, sıcak uğultu"
+   },
+   "url": "https://etokoc.github.io/sleepopt-sounds/sounds/brown_noise.ogg"
+  },
+  {
+   "id": "cabin_hum",
+   "file": "cabin_hum.ogg",
+   "category": "noise",
+   "bundled": false,
+   "volume": 0.5,
+   "license": "Synth",
+   "credit": "Generated for SleepOpt (ffmpeg synthesis)",
+   "bytes": 1550046,
+   "sha256": "a6df7f8e4b9f652bbdeefcda18469e68e44e9fdcba102ad39b55d21f0f36e136",
+   "name": {
+    "en": "Cabin Hum",
+    "tr": "Kabin Uğultusu"
+   },
+   "mood": {
+    "en": "Like a night flight",
+    "tr": "Gece uçuşu gibi"
+   },
+   "url": "https://etokoc.github.io/sleepopt-sounds/sounds/cabin_hum.ogg"
+  },
+  {
+   "id": "calm_heartbeat",
+   "file": "calm_heartbeat.ogg",
+   "category": "ambient",
+   "bundled": false,
+   "volume": 0.45,
+   "license": "Synth",
+   "credit": "Generated for SleepOpt (ffmpeg synthesis)",
+   "bytes": 822522,
+   "sha256": "e334ce3fd79056c2b828935aef7a51162696fb46b4e92aa154096a3ea6f41675",
+   "name": {
+    "en": "Calm Heartbeat",
+    "tr": "Sakin Kalp Atışı"
+   },
+   "mood": {
+    "en": "60 bpm, like a lullaby",
+    "tr": "Dakikada 60, ninni gibi"
+   },
+   "url": "https://etokoc.github.io/sleepopt-sounds/sounds/calm_heartbeat.ogg"
+  },
+  {
+   "id": "deep_space",
+   "file": "deep_space.ogg",
+   "category": "ambient",
+   "bundled": false,
+   "volume": 0.5,
+   "license": "Synth",
+   "credit": "Generated for SleepOpt (ffmpeg synthesis)",
+   "bytes": 1149436,
+   "sha256": "da43339f9ac5d03e81d377d6f4030120cda43a2a76e733a142efd6cb78b8c6ea",
+   "name": {
+    "en": "Deep Space",
+    "tr": "Derin Uzay"
+   },
+   "mood": {
+    "en": "Low cosmic drone",
+    "tr": "Alçak kozmik uğultu"
+   },
+   "url": "https://etokoc.github.io/sleepopt-sounds/sounds/deep_space.ogg"
+  },
+  {
+   "id": "gentle_stream",
+   "file": "gentle_stream.ogg",
+   "category": "water",
+   "bundled": false,
+   "volume": 0.45,
+   "license": "Synth",
+   "credit": "Generated for SleepOpt (ffmpeg synthesis)",
+   "bytes": 1851008,
+   "sha256": "e15001df64ac25901de19c8fef98ed92e1754493e3dd5ccc0cf11db47ca301b8",
+   "name": {
+    "en": "Gentle Stream",
+    "tr": "Küçük Dere"
+   },
+   "mood": {
+    "en": "Trickling water",
+    "tr": "Şırıldayan su"
+   },
+   "url": "https://etokoc.github.io/sleepopt-sounds/sounds/gentle_stream.ogg"
+  },
+  {
+   "id": "night_wind",
+   "file": "night_wind.ogg",
+   "category": "ambient",
+   "bundled": false,
+   "volume": 0.5,
+   "license": "Synth",
+   "credit": "Generated for SleepOpt (ffmpeg synthesis)",
+   "bytes": 1771006,
+   "sha256": "deb50d2d3b0f8fdfcb39636bb93fdadb1c753b5413e0fcb3aaec84ac9257d4e0",
+   "name": {
+    "en": "Night Wind",
+    "tr": "Gece Rüzgarı"
+   },
+   "mood": {
+    "en": "Gusts outside",
+    "tr": "Dışarıda esinti"
+   },
+   "url": "https://etokoc.github.io/sleepopt-sounds/sounds/night_wind.ogg"
+  },
+  {
+   "id": "pink_noise",
+   "file": "pink_noise.ogg",
+   "category": "noise",
+   "bundled": false,
+   "volume": 0.45,
+   "license": "Synth",
+   "credit": "Generated for SleepOpt (ffmpeg synthesis)",
+   "bytes": 1846140,
+   "sha256": "1847206db55860bcaae60cd7210770e2ed4b08ddb902c40a7b839d2a40019523",
+   "name": {
+    "en": "Pink Noise",
+    "tr": "Pembe Gürültü"
+   },
+   "mood": {
+    "en": "Softer, balanced hush",
+    "tr": "Daha yumuşak, dengeli"
+   },
+   "url": "https://etokoc.github.io/sleepopt-sounds/sounds/pink_noise.ogg"
+  },
+  {
+   "id": "soft_static_rain",
+   "file": "soft_static_rain.ogg",
+   "category": "rain",
+   "bundled": false,
+   "volume": 0.45,
+   "license": "Synth",
+   "credit": "Generated for SleepOpt (ffmpeg synthesis)",
+   "bytes": 1858709,
+   "sha256": "52ff203244b3365494e2e760a4a3b97106571318710c131098b649c50dd4bba4",
+   "name": {
+    "en": "Drizzle Hush",
+    "tr": "Çisenti"
+   },
+   "mood": {
+    "en": "Fine, even drizzle",
+    "tr": "İnce, düzenli çisenti"
+   },
+   "url": "https://etokoc.github.io/sleepopt-sounds/sounds/soft_static_rain.ogg"
+  },
+  {
+   "id": "synth_ocean",
+   "file": "synth_ocean.ogg",
+   "category": "water",
+   "bundled": false,
+   "volume": 0.55,
+   "license": "Synth",
+   "credit": "Generated for SleepOpt (ffmpeg synthesis)",
+   "bytes": 1458669,
+   "sha256": "b491565d86546191773e332057b7b04659e8c88d374b5741777cad7bbc8e0d68",
+   "name": {
+    "en": "Slow Tide",
+    "tr": "Yavaş Gelgit"
+   },
+   "mood": {
+    "en": "Breathe with the waves",
+    "tr": "Dalgalarla nefes al"
+   },
+   "url": "https://etokoc.github.io/sleepopt-sounds/sounds/synth_ocean.ogg"
+  },
+  {
+   "id": "white_noise",
+   "file": "white_noise.ogg",
+   "category": "noise",
+   "bundled": false,
+   "volume": 0.4,
+   "license": "Synth",
+   "credit": "Generated for SleepOpt (ffmpeg synthesis)",
+   "bytes": 1838216,
+   "sha256": "d028cf950e9f376d44171f184defbf8c8cb363feff87282580884fc61dd8dee8",
+   "name": {
+    "en": "White Noise",
+    "tr": "Beyaz Gürültü"
+   },
+   "mood": {
+    "en": "Masks every sound",
+    "tr": "Her sesi bastırır"
+   },
+   "url": "https://etokoc.github.io/sleepopt-sounds/sounds/white_noise.ogg"
+  },
+  {
+   "id": "campfire",
+   "file": "campfire.ogg",
+   "category": "ambient",
+   "bundled": false,
+   "volume": 0.55,
+   "license": "CC0",
+   "credit": "\"campfire.wav\" by Spandau (Freesound, CC0) https://freesound.org/people/Spandau/sounds/40699/",
+   "bytes": 3476278,
+   "sha256": "c2f042168e12b7481e31a6813cad297d014e35299942f549cf34a8ca81427d7d",
+   "name": {
+    "en": "Campfire",
+    "tr": "Kamp Ateşi"
+   },
+   "mood": {
+    "en": "Crackling logs",
+    "tr": "Çıtırdayan odunlar"
+   },
+   "url": "https://etokoc.github.io/sleepopt-sounds/sounds/campfire.ogg"
+  },
+  {
+   "id": "fireplace",
+   "file": "fireplace.ogg",
+   "category": "ambient",
+   "bundled": false,
+   "volume": 0.55,
+   "license": "CC0",
+   "credit": "\"Aachen_Burning Fireplace Crackling Fire Sounds.wav\" by visionear (Freesound, CC0) https://freesound.org/people/visionear/sounds/501417/",
+   "bytes": 5193869,
+   "sha256": "a8bff0a79008b7cb0eb5fe1ad24035f317159b8da1551e381dceaef45222d4c4",
+   "name": {
+    "en": "Cozy Fireplace",
+    "tr": "Şömine"
+   },
+   "mood": {
+    "en": "Warm & crackling",
+    "tr": "Sıcak ve çıtırtılı"
+   },
+   "url": "https://etokoc.github.io/sleepopt-sounds/sounds/fireplace.ogg"
+  },
+  {
+   "id": "forest_birds",
+   "file": "forest_birds.ogg",
+   "category": "nature",
+   "bundled": false,
+   "volume": 0.5,
+   "license": "CC0",
+   "credit": "\"Birds In Spring (Scotland)\" by BurghRecords (Freesound, CC0) https://freesound.org/people/BurghRecords/sounds/463903/",
+   "bytes": 1937054,
+   "sha256": "085e0621eb477f69b84c14d5e28669cb7acfa07410b1b994932a07ed7ba700c7",
+   "name": {
+    "en": "Forest Birds",
+    "tr": "Orman Kuşları"
+   },
+   "mood": {
+    "en": "Spring morning",
+    "tr": "Bahar sabahı"
+   },
+   "url": "https://etokoc.github.io/sleepopt-sounds/sounds/forest_birds.ogg"
+  },
+  {
+   "id": "mountain_river",
+   "file": "mountain_river.ogg",
+   "category": "water",
+   "bundled": false,
+   "volume": 0.55,
+   "license": "CC0",
+   "credit": "\"Relaxing, Mountains, Rivers, Streams, Running Water\" by INNORECORDS (Freesound, CC0) https://freesound.org/people/INNORECORDS/sounds/469009/",
+   "bytes": 4821578,
+   "sha256": "43714c8ee20600e0b9a2f7aea6b04b9a2d09b8e4f2423bc1cc8e2acd56bba017",
+   "name": {
+    "en": "Mountain River",
+    "tr": "Dağ Nehri"
+   },
+   "mood": {
+    "en": "Running water",
+    "tr": "Akan su"
+   },
+   "url": "https://etokoc.github.io/sleepopt-sounds/sounds/mountain_river.ogg"
+  },
+  {
+   "id": "night_crickets",
+   "file": "night_crickets.ogg",
+   "category": "nature",
+   "bundled": false,
+   "volume": 0.5,
+   "license": "CC0",
+   "credit": "\"Forest at night, crickets, cicadas and insects in the Sian Ka'an Biosphere Reserve\" by felix.blume (Freesound, CC0) https://freesound.org/people/felix.blume/sounds/328293/",
+   "bytes": 4882241,
+   "sha256": "7fce2ebbd199f55619e49f3684035d8ad0c7d0c097cc2bcaaa12f539fa4bad31",
+   "name": {
+    "en": "Summer Crickets",
+    "tr": "Cırcır Böcekleri"
+   },
+   "mood": {
+    "en": "Warm night air",
+    "tr": "Ilık yaz gecesi"
+   },
+   "url": "https://etokoc.github.io/sleepopt-sounds/sounds/night_crickets.ogg"
+  },
+  {
+   "id": "night_train",
+   "file": "night_train.ogg",
+   "category": "ambient",
+   "bundled": false,
+   "volume": 0.5,
+   "license": "CC0",
+   "credit": "\"trainride inside recording\" by gecop (Freesound, CC0) https://freesound.org/people/gecop/sounds/525057/",
+   "bytes": 4088060,
+   "sha256": "9ae983f971548fe5822772c350110b45f8a7c63e3c8c3ba0f49bcd252e7f0292",
+   "name": {
+    "en": "Night Train",
+    "tr": "Gece Treni"
+   },
+   "mood": {
+    "en": "Rhythm of the rails",
+    "tr": "Rayların ritmi"
+   },
+   "url": "https://etokoc.github.io/sleepopt-sounds/sounds/night_train.ogg"
+  },
+  {
+   "id": "ocean_waves",
+   "file": "ocean_waves.ogg",
+   "category": "water",
+   "bundled": false,
+   "volume": 0.6,
+   "license": "CC0",
+   "credit": "\"Big waves hit land.wav\" by straget (Freesound, CC0) https://freesound.org/people/straget/sounds/412308/",
+   "bytes": 4415525,
+   "sha256": "50c15233a94b694feb798a226c807bc6ba7492cd5aa25056058aa78a6b32e9b4",
+   "name": {
+    "en": "Ocean Waves",
+    "tr": "Okyanus Dalgaları"
+   },
+   "mood": {
+    "en": "Waves on the shore",
+    "tr": "Kıyıya vuran dalgalar"
+   },
+   "url": "https://etokoc.github.io/sleepopt-sounds/sounds/ocean_waves.ogg"
+  },
+  {
+   "id": "pond_frogs",
+   "file": "pond_frogs.ogg",
+   "category": "nature",
+   "bundled": false,
+   "volume": 0.5,
+   "license": "CC0",
+   "credit": "\"Frogs Toads April 10 2017.wav\" by Danjocross (Freesound, CC0) https://freesound.org/people/Danjocross/sounds/387868/",
+   "bytes": 2861299,
+   "sha256": "3b9a6d292f902e12771bd32fa0e2d4cc909540bf3ff32b3d57a8ebf2be1098cc",
+   "name": {
+    "en": "Night Pond",
+    "tr": "Gece Göleti"
+   },
+   "mood": {
+    "en": "Frogs & water",
+    "tr": "Kurbağalar ve su"
+   },
+   "url": "https://etokoc.github.io/sleepopt-sounds/sounds/pond_frogs.ogg"
+  },
+  {
+   "id": "quiet_cafe",
+   "file": "quiet_cafe.ogg",
+   "category": "ambient",
+   "bundled": false,
+   "volume": 0.45,
+   "license": "CC0",
+   "credit": "\"People talking at cafe ambience\" by priesjensen (Freesound, CC0) https://freesound.org/people/priesjensen/sounds/482990/",
+   "bytes": 1887189,
+   "sha256": "739b6fdc30090e858b6fd93f26a8bda88bd1f198c3188d597670a2b14452eb0a",
+   "name": {
+    "en": "Quiet Café",
+    "tr": "Sakin Kafe"
+   },
+   "mood": {
+    "en": "Soft chatter & cups",
+    "tr": "Hafif sohbet ve fincanlar"
+   },
+   "url": "https://etokoc.github.io/sleepopt-sounds/sounds/quiet_cafe.ogg"
+  },
+  {
+   "id": "rain_roof",
+   "file": "rain_roof.ogg",
+   "category": "rain",
+   "bundled": false,
+   "volume": 0.65,
+   "license": "CC0",
+   "credit": "\"Rain_06.wav\" by Q.K. (Freesound, CC0) https://freesound.org/people/Q.K./sounds/56311/",
+   "bytes": 1445524,
+   "sha256": "abc6614f9b422886ea629969a4b293a6908359549f9a39e7a4c19e7f3a185c21",
+   "name": {
+    "en": "Rain on the Roof",
+    "tr": "Çatıda Yağmur"
+   },
+   "mood": {
+    "en": "Cozy & close",
+    "tr": "Sıcak ve yakın"
+   },
+   "url": "https://etokoc.github.io/sleepopt-sounds/sounds/rain_roof.ogg"
+  },
+  {
+   "id": "rain_tent",
+   "file": "rain_tent.ogg",
+   "category": "rain",
+   "bundled": false,
+   "volume": 0.6,
+   "license": "CC0",
+   "credit": "\"In the Tent - Rain\" by pulswelle (Freesound, CC0) https://freesound.org/people/pulswelle/sounds/251233/",
+   "bytes": 4437700,
+   "sha256": "980ce38271d81a983f961a07d4be4e16697c721f38f7fc8d3d8a851d995bb772",
+   "name": {
+    "en": "Rain on a Tent",
+    "tr": "Çadırda Yağmur"
+   },
+   "mood": {
+    "en": "Camping night",
+    "tr": "Kamp gecesi"
+   },
+   "url": "https://etokoc.github.io/sleepopt-sounds/sounds/rain_tent.ogg"
+  },
+  {
+   "id": "thunderstorm",
+   "file": "thunderstorm.ogg",
+   "category": "rain",
+   "bundled": false,
+   "volume": 0.6,
+   "license": "CC0",
+   "credit": "\"Thunderstorm Ambience.wav\" by chrscrwfrd18 (Freesound, CC0) https://freesound.org/people/chrscrwfrd18/sounds/157001/",
+   "bytes": 4675510,
+   "sha256": "75a0b56b34ba9c8592e93317d580413bc6efb42a454cabcb8886c2c7bb4d677c",
+   "name": {
+    "en": "Thunderstorm",
+    "tr": "Gök Gürültülü Fırtına"
+   },
+   "mood": {
+    "en": "Distant rolling thunder",
+    "tr": "Uzaktan gök gürültüsü"
+   },
+   "url": "https://etokoc.github.io/sleepopt-sounds/sounds/thunderstorm.ogg"
+  },
+  {
+   "id": "wind_trees",
+   "file": "wind_trees.ogg",
+   "category": "nature",
+   "bundled": false,
+   "volume": 0.5,
+   "license": "CC0",
+   "credit": "\"ForestDay_BW.66.wav\" by sonidosreales245 (Freesound, CC0) https://freesound.org/people/sonidosreales245/sounds/517042/",
+   "bytes": 2068679,
+   "sha256": "1e1a6942afd71b9000e014879a18de3d1ef4710deed6f6146a7ead067a45faba",
+   "name": {
+    "en": "Wind in the Trees",
+    "tr": "Ağaçlarda Rüzgar"
+   },
+   "mood": {
+    "en": "Rustling leaves",
+    "tr": "Hışırdayan yapraklar"
+   },
+   "url": "https://etokoc.github.io/sleepopt-sounds/sounds/wind_trees.ogg"
+  }
+ ]
+}
